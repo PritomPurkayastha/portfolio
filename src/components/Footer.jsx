@@ -6,7 +6,7 @@ export default function Footer() {
         <footer className="footer">
             <div className="container">
                 <p className="footer-text">
-                    © 2024 <span className="gradient-text">Pritom Purkayastha</span>. Built with React & ❤️
+                    © {new Date().getFullYear()} <span className="gradient-text">Pritom Purkayastha</span>. Built with React & ❤️
                 </p>
 
                 <div className="footer-links">
